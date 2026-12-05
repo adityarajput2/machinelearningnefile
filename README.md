@@ -61,6 +61,11 @@ Repository for Machine Learning class notes, practical implementations, datasets
   - Handling imbalanced datasets using `imblearn` (`RandomUnderSampler`, `RandomOverSampler`, `SMOTE`, `ADASYN`, `TomekLinks`, `NearMiss`)
   - Understanding Data Leakage (scaling leakage and imputation leakage) and prevention strategies
 
+- **[Class 14: EDA, Skewness Analysis & Box-Cox Transformation](class-14.ipynb)**
+  - Exploratory data analysis on the Wholesale Customers dataset (distributions, pie charts, grouped aggregations, and correlation heatmap)
+  - Analyzing feature skewness with histograms/KDE plots and normalizing distributions via `PowerTransformer(method='box-cox')`
+  - Setup for `GaussianNB` classification and evaluation metrics
+
 ---
 
 ## 📂 Datasets & Models
