@@ -57,6 +57,10 @@ Repository for Machine Learning class notes, practical implementations, datasets
   - Hyperparameter tuning across neighbor counts (`k`) and weighting schemes
   - Model validation using `StratifiedKFold` cross-validation and `cross_val_score`
 
+- **[Class 13: Imbalanced Dataset Sampling & Data Leakage](class-13.ipynb)**
+  - Handling imbalanced datasets using `imblearn` (`RandomUnderSampler`, `RandomOverSampler`, `SMOTE`, `ADASYN`, `TomekLinks`, `NearMiss`)
+  - Understanding Data Leakage (scaling leakage and imputation leakage) and prevention strategies
+
 ---
 
 ## 📂 Datasets & Models
