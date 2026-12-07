@@ -80,6 +80,7 @@ Repository for Machine Learning class notes, practical implementations, datasets
 - **[`train_u6lujuX_CVtuZ9i.csv`](train_u6lujuX_CVtuZ9i.csv)** - Training dataset for loan prediction.
 - **[`test_Y3wMUE5_7gLdaTN.csv`](test_Y3wMUE5_7gLdaTN.csv)** - Testing dataset for loan prediction.
 - **[`logistic_regression.pkl`](logistic_regression.pkl)** - Serialized, pre-trained Logistic Regression model saved with `joblib`.
+- **[`gb.pkl`](gb.pkl)** - Serialized, pre-trained Gaussian Naive Bayes (`GaussianNB`) model.
 
 ---
 
