@@ -66,6 +66,10 @@ Repository for Machine Learning class notes, practical implementations, datasets
   - Analyzing feature skewness with histograms/KDE plots and normalizing distributions via `PowerTransformer(method='box-cox')`
   - Setup for `GaussianNB` classification and evaluation metrics
 
+- **[Class 15: Support Vector Machine (SVC) & Hyperparameter Tuning](class-15.ipynb)**
+  - Multi-class classification on the Iris dataset using `SVC` (`decision_function_shape='ovr'`) and `LabelEncoder`
+  - Hyperparameter tuning with `GridSearchCV` (`cv=5`) across `C`, `kernel` (`linear`, `rbf`, `sigmoid`), and `gamma` (`auto`, `scale`)
+
 ---
 
 ## 📂 Datasets & Models
